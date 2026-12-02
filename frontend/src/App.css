@@ -1,0 +1,117 @@
+/* Közös alapstílusok és márkaszínek minden oldalhoz (a színek a WeltWagen logóból jönnek). */
+
+:root {
+  --navy: #0b1c45;
+  --navy-deep: #07122e;
+  --blue: #0056b3;
+  --blue-dark: #004494;
+  --red: #d42a33;
+  --muted: #45506b;
+  --surface: #f0f2f5;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Minden kattintható elem mutató kurzort kap */
+a,
+button,
+[role='button'] {
+  cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* Tartalomszélesség; a szekciók háttere ettől függetlenül kitölti a képernyőt */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Gombok és linkek ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-height: 42px;
+  padding: 0 18px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-large {
+  min-height: 50px;
+  padding: 0 26px;
+  font-size: 1.0625rem;
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--blue-dark);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: #cfd5df;
+  color: var(--navy);
+}
+
+.btn-ghost:hover {
+  border-color: var(--navy);
+}
+
+.btn-light {
+  background: #ffffff;
+  color: var(--navy);
+}
+
+.btn-light:hover {
+  background: #dfe8f7;
+}
+
+.text-link {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .btn {
+    padding: 0 14px;
+  }
+}

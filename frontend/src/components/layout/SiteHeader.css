@@ -1,0 +1,126 @@
+/* Oldalfejléc stílusai. */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #e3e6ec;
+}
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 68px;
+}
+
+.site-wordmark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  color: var(--navy);
+  text-decoration: none;
+  font-size: 1.375rem;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: -0.03em;
+}
+
+/* A logó kék-piros ferde csíkjai */
+.site-wordmark-stripes {
+  width: 26px;
+  height: 20px;
+  background: linear-gradient(90deg, var(--blue) 0 40%, transparent 40% 60%, var(--red) 60% 100%);
+  transform: skewX(-24deg);
+}
+
+.site-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.site-header-link {
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-header-link:hover {
+  color: var(--blue);
+}
+
+.site-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.site-user-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #ffffff;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.site-user-name {
+  max-width: 240px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.site-logout-icon {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  /* A regisztráció a hero gombjában is elérhető, a keskeny fejlécben nem fér el */
+  .site-header-link {
+    display: none;
+  }
+
+  .site-header-actions {
+    gap: 10px;
+  }
+
+  /* Telefonon a kijelentkezés ikon, hogy a név kiférjen */
+  .site-logout-text,
+  .site-user-avatar {
+    display: none;
+  }
+
+  .site-logout-icon {
+    display: block;
+  }
+
+  .site-logout {
+    width: 42px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .site-wordmark {
+    font-size: 1.125rem;
+    gap: 8px;
+  }
+
+  .site-wordmark-stripes {
+    width: 20px;
+    height: 16px;
+  }
+}

@@ -467,3 +467,17 @@ tényleges forráskód és a kész alkalmazás állapotjelentése.
 
 **WeltWagen -- Átláthatóbb út a külföldi autóajánlattól a magyarországi
 átvételig.**
+
+------------------------------------------------------------------------
+
+## Futtatás helyben
+
+A projekt két külön részből áll: `frontend/` (React + Vite) és
+`backend/` (Node.js + Express + MySQL).
+
+1.  Adatbázis: hozz létre egy `weltwagen` adatbázist, és futtasd le
+    benne a `backend/migrations/` SQL-fájljait sorrendben.
+2.  Backend: `cd backend`, másold a `.env.example` fájlt `.env` néven,
+    töltsd ki, majd `npm install` és `npm run dev` (port: 5000).
+3.  Frontend: `cd frontend`, `npm install`, `npm run dev`
+    (http://localhost:5173).

@@ -1,0 +1,28 @@
+/* Fogadóoldal: oldalváz és a szekciók közös címstílusa. */
+
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--navy);
+  background: #ffffff;
+}
+
+.home main {
+  flex: 1;
+}
+
+.home h2 {
+  font-size: clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.home-section-lead {
+  max-width: 36em;
+  margin-top: 12px;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--muted);
+}

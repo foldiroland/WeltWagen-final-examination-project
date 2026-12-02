@@ -1,0 +1,8 @@
+/* Oldallábléc stílusai. */
+
+.site-footer {
+  padding: 24px 0;
+  background: var(--navy-deep);
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.9375rem;
+}

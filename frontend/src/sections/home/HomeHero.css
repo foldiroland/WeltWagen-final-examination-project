@@ -1,0 +1,83 @@
+/* Főoldal hero szekció. */
+
+.home-hero {
+  padding: 72px 0 88px;
+}
+
+.home-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.home-hero h1 {
+  font-size: clamp(2.25rem, 1.4rem + 3vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+}
+
+.home-hero h1 span {
+  display: block;
+  color: var(--blue);
+}
+
+.home-lead {
+  max-width: 34em;
+  margin-top: 24px;
+  font-size: 1.1875rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.home-sources {
+  margin-top: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+  margin-top: 32px;
+}
+
+/* A logó JPG törtfehér háttere így beleolvad a fehér szekcióba */
+.home-hero-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 560px;
+  justify-self: end;
+  mix-blend-mode: multiply;
+  filter: brightness(1.04);
+}
+
+@media (max-width: 900px) {
+  .home-hero {
+    padding: 48px 0 64px;
+  }
+
+  .home-hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .home-hero-logo {
+    max-width: 420px;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-hero-logo {
+    display: none;
+  }
+
+  .home-hero-actions .btn {
+    width: 100%;
+  }
+}
