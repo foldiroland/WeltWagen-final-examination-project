@@ -53,7 +53,8 @@ function Login() {
             // Token és felhasználói adatok mentése
             login(data.token, data.user);
 
-            navigate('/');
+            // Vissza a főoldalra; a bejelentkezés ne maradjon az előzményekben
+            navigate('/', { replace: true });
 
         } catch (error) {
             setError(error.message);

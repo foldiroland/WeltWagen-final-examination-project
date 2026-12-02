@@ -7,13 +7,12 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-body {
+body:has(.login-container) {
   background-color: #f0f2f5;
-  margin: 0;
 }
 
-/* A React fő tárolóját állítjuk be középre igazításra */
-#root {
+/* A React fő tárolóját állítjuk be középre igazításra (csak ezen az oldalon) */
+#root:has(> .login-container) {
   display: flex;
   justify-content: center;
   align-items: center;

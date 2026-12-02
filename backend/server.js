@@ -1,26 +1,19 @@
-
+// WeltWagen API: Express server entry point.
+import './env.js'; // must stay the first import: the DB pool reads the env on load
 import express from 'express';
-import dotenv from 'dotenv';
+import cors from 'cors';
 import authRouter from './routes/auth.js';
-import {
-    register,
-    login
-} from './controllers/authController.js';
-
-dotenv.config();
 
 const app = express();
-const port = process.env.PORT || 5713;
-const router = express.Router();
+const port = process.env.PORT || 5000;
 
+// The Vite frontend runs on another port, so the browser needs CORS permission.
+const clientUrls = (process.env.CLIENT_URL || 'http://localhost:5173,http://127.0.0.1:5173').split(',');
+app.use(cors({ origin: clientUrls }));
 app.use(express.json());
 
 // API routes
 app.use('/api/auth', authRouter);
-// register
-router.post('/register', register);
-// login
-router.post('/login', login);
 
 // default route
 app.get('/', (req, res) => {

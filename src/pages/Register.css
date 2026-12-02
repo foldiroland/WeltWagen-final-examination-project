@@ -5,15 +5,12 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-body {
+body:has(.register-container) {
   background-color: #f0f2f5;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-  padding: 20px; 
 }
-#root {
+
+/* Középre igazított kártya (csak ezen az oldalon) */
+#root:has(> .register-container) {
   display: flex;
   justify-content: center;
   align-items: center;

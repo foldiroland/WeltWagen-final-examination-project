@@ -1,0 +1,20 @@
+/* Közös alapstílusok minden oldalhoz. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Minden kattintható elem mutató kurzort kap */
+a,
+button,
+[role='button'] {
+  cursor: pointer;
+}
